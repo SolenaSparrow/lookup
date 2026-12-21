@@ -29,7 +29,7 @@ database = {
 st.title("Lookup")
 
 if st.button("Lock"):
-  st.session_state["authenticated"]
+  st.session_state["authenticated"] = False
   st.rerun()
 
 query = st.text_input("Search").strip().lower()
