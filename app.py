@@ -38,7 +38,7 @@ if query:
   words = query.split()
   matches = {
     k: v for k, v in database.items()
-    if all(w in f"{k} {v}".lower() for w in words)
+    if all(w in k.lower() for w in words)
   }
   if matches:
     for key, value in matches.items():
