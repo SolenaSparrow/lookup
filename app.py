@@ -22,8 +22,8 @@ if not check_password():
 
 # DATABASE
 database = {
-  "Test1" : "0-1L"
-  "Test2" : "0-1L" 
+  "Test1" : "0-1L",
+  "Test2" : "0-1L" ,
 }
 
 st.title("Lookup")
